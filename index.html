@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Personal bio page for [Your Name] — web developer, projects, and contact." />
+  <title>[Your Name] — Bio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title">Your Name</h1>
+      <p class="subtitle">Frontend Developer • Curious Problem Solver</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="about-heading">
+      <img src="images/profile.jpg" alt="Photo of Your Name" class="profile-photo">
+      <div class="hero-text">
+        <h2 id="about-heading">Hi — I'm Your Name</h2>
+        <p>Short bio: two or three sentences about what you do, tools you use, and what you enjoy building.</p>
+        <p><strong>Location:</strong> City, Country</p>
+        <div class="cta">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="mailto:you@example.com" class="btn btn-secondary">Email Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills" aria-labelledby="skills-heading">
+      <h3 id="skills-heading">Skills</h3>
+      <ul class="skill-list">
+        <li>HTML &amp; CSS</li>
+        <li>JavaScript (ES6+)</li>
+        <li>Responsive Design</li>
+        <li>Git &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="projects" aria-labelledby="projects-heading">
+      <h3 id="projects-heading">Selected Projects</h3>
+      <article class="project">
+        <h4>Project One</h4>
+        <p>Short description. <a href="#" rel="noopener">View live</a> • <a href="#" rel="noopener">Source</a></p>
+      </article>
+      <!-- Repeat for other projects -->
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-heading">
+      <h3 id="contact-heading">Contact</h3>
+      <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+      <p>Social: <a href="#" rel="noopener">LinkedIn</a> • <a href="#" rel="noopener">GitHub</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Your Name — Built with HTML &amp; CSS</small>
+    </div>
+  </footer>
+
+  <script>
+    // tiny script for dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
